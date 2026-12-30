@@ -1,0 +1,20 @@
+import { NextResponse } from 'next/server';
+import { connectDB } from '@/lib/mongodb';
+
+export const runtime = 'nodejs';
+
+export async function GET() {
+  try {
+    await connectDB();
+    return NextResponse.json({ ok: true, database: 'connected' });
+  } catch (error) {
+    return NextResponse.json(
+      {
+        ok: false,
+        database: 'unavailable',
+        message: error instanceof Error ? error.message : 'MongoDB connection failed',
+      },
+      { status: 503 }
+    );
+  }
+}

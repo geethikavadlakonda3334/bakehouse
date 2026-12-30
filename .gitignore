@@ -1,0 +1,9 @@
+# Dependencies & build output
+node_modules/
+.next/
+out/
+
+# Local environment secrets
+.env
+.env.local
+.env.*.local

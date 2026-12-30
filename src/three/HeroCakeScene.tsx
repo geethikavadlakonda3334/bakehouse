@@ -4,7 +4,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, ThreeEvent, useFrame, useThree } from '@react-three/fiber';
 import { ContactShadows, Environment, Lightformer } from '@react-three/drei';
 import * as THREE from 'three';
-import { HeroSlide } from '../../data/products';
+import { HeroSlide } from '../data/products';
 import {
   getBakedCheesecakeTexture,
   getCreamBumpTexture,
